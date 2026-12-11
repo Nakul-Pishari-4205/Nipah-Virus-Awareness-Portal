@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="nivShieldGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#be123c" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M32 4L10 13.5V30.5C10 44.8 19.4 56.9 32 60C44.6 56.9 54 44.8 54 30.5V13.5L32 4Z"
+    fill="url(#nivShieldGrad)"
+  />
+  <path
+    d="M32 7.5L13.5 15.5V30.4C13.5 42.9 21.4 53.5 32 56.4C42.6 53.5 50.5 42.9 50.5 30.4V15.5L32 7.5Z"
+    stroke="rgba(255,255,255,0.28)"
+    stroke-width="1.5"
+  />
+  <rect x="28.5" y="19" width="7" height="24" rx="2" fill="#ffffff" />
+  <rect x="20" y="27.5" width="24" height="7" rx="2" fill="#ffffff" />
+</svg>

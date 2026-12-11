@@ -1,0 +1,8 @@
+{
+  "name": "Nipah Virus Awareness Portal",
+  "description": "Educational public-health awareness initiative providing verified scientific information, prevention guidance, historical context, and official references on Nipah virus (NiV). Created by Pishari Nakul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
